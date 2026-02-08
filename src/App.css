@@ -1,0 +1,30 @@
+#root {
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  gap: 25px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+    min-width: 200px;
+}
+.menus {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    justify-content: space-between;
+}
+.links {
+    display: flex;
+    gap: 20px;
+}
