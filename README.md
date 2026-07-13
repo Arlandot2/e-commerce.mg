@@ -1,18 +1,67 @@
-# React + Vite
+# e-commerce.mg
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projet front-end React base sur `Vite` pour structurer la pratique d'un site e-commerce.
 
-Currently, two official plugins are available:
+## Objectif
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Ce depot sert a :
 
-## React Compiler
+- organiser la pratique front-end autour d'un cas reel ;
+- prendre comme reference un projet e-commerce existant ;
+- construire une interface propre, responsive et evolutive ;
+- preparer un cadre de travail avant l'implementation complete.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Stack actuelle
 
-Note: This will impact Vite dev & build performances.
+- `React 19`
+- `Vite`
+- `React Router`
+- `ESLint`
 
-## Expanding the ESLint configuration
+## Structure actuelle
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/App.jsx` : point d'entree de l'application
+- `src/Navbar.jsx` : navigation principale
+- `src/Home.jsx` : page d'accueil
+- `src/About.jsx` : page de presentation
+- `src/App.css` et `src/index.css` : styles globaux
+
+## Organisation de la pratique front-end
+
+La pratique sera conduite en 4 etapes :
+
+1. cadrer le besoin et les pages a produire ;
+2. definir une structure front-end claire ;
+3. integrer les composants et les styles ;
+4. connecter plus tard les donnees et les interactions.
+
+## Reference de travail
+
+Le projet actuel est utilise comme base de demonstration pour :
+
+- la navigation ;
+- le decoupage en composants ;
+- l'organisation des fichiers ;
+- la preparation d'une future interface e-commerce.
+
+## Cahier des charges
+
+Le cahier des charges du projet est disponible ici :
+
+- `docs/cahier-des-charges.md`
+
+## Demarrage
+
+```bash
+npm install
+npm run dev
+```
+
+## Prochaine etape recommande
+
+Apres validation du cahier des charges, la suite logique est :
+
+- refondre la structure des pages ;
+- definir les composants e-commerce ;
+- mettre en place la charte visuelle ;
+- integrer les premieres sections de la page d'accueil.

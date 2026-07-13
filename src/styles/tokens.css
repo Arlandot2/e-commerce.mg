@@ -1,0 +1,8 @@
+:root {
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-accent: #ea580c;
+  --color-accent-soft: #fff1e6;
+  --color-border: rgba(148, 163, 184, 0.25);
+  --surface-card: rgba(255, 255, 255, 0.96);
+}
